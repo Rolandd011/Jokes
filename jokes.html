@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <title>JokeAPI Adatlekérő</title>
+  <link rel="stylesheet" href="jokes.css">
+  <script defer src="jokes.js"></script>
+</head>
+<body>
+  <header>
+    <h1>JokeAPI Adatlekérő</h1>
+    <p>Válassz módot a vicc lekéréséhez!</p>
+  </header>
+
+  <main>
+    <div class="controls">
+      <select id="mode">
+        <option value="random">Véletlenszerű</option>
+        <option value="id">ID alapján</option>
+        <option value="category">Kategória alapján</option>
+      </select>
+      <input type="text" id="inputValue" placeholder="Adj meg ID-t vagy kategóriát">
+      <button id="fetchBtn">Lekérés</button>
+    </div>
+
+    <section id="output"></section>
+
+    <div class="more">
+      <button id="newFetchBtn">Újabb vicc</button>
+    </div>
+  </main>
+</body>
+</html>
